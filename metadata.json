@@ -1,0 +1,7 @@
+{
+  "name": "Catálogo AR TECHNOLOGY STORE",
+  "description": "Un catálogo de productos elegante y responsivo con integración directa a WhatsApp y un asistente de ventas IA.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
